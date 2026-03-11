@@ -1,0 +1,7 @@
+{
+  "name": "Fotos limpas - Criador 3D Pro",
+  "description": "Uma aplicação profissional para criar imagens 3D ultra-realistas e papéis de parede limpos para Android usando a tecnologia Gemini Pro Image.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
